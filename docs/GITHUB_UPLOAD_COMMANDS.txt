@@ -1,0 +1,17 @@
+Suggested repository name:
+computer-vision-face-analysis-toolkit
+
+Upload commands:
+
+cd ~/Downloads
+unzip computer-vision-face-analysis-toolkit-github-ready.zip
+cd computer-vision-face-analysis-toolkit-github-ready
+rm -rf .git
+
+git init
+git add .
+git commit -m "Initial commit - Computer Vision Face Analysis Toolkit"
+git branch -M main
+git remote add origin https://github.com/hasanabdulslam/computer-vision-face-analysis-toolkit.git
+printf "host=github.com\nprotocol=https\n\n" | git credential-osxkeychain erase
+git push -u origin main

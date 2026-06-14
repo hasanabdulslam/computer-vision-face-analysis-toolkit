@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Sensitive/private/local data
+*.zip
+*.rar
+*.7z
+*.dat
+*.caffemodel
+*.mp4
+*.avi
+*.mov
+*.jpg
+*.jpeg
+*.png
+!docs/screenshots/*.png
+!assets/images/*.png
+.env
